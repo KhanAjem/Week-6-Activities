@@ -13,7 +13,7 @@ namespace TigerSoccerClub
             Jersey = jersey;
             Price = price;
         }
-
+        //Add a comment
         public int Players { get; set; }
         public string Name { get; set; }
         public string Registration { get; set; }
